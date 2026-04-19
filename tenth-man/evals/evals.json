@@ -1,0 +1,23 @@
+{
+  "skill_name": "tenth-man",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm thinking about adding a real-time collaborative whiteboard feature to NestPrep's interview prep platform. The idea is that during mock interviews, both the candidate and the AI interviewer can draw diagrams, write pseudocode, and annotate things on a shared canvas. This would make system design and coding interviews feel more realistic. We'd use something like tldraw or Excalidraw embedded in the web app. What do you think — should we build this?",
+      "expected_output": "Should conduct Socratic interview (multiple rounds), select 10 business-relevant personas specific to EdTech/interview-prep context, run parallel persona analyses, designate a 10th Man, and produce a structured final report with clear 10th Man Exception section.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We're considering switching our AI feedback generation from Google Gemini to a self-hosted open-source LLM (like Llama 3) to reduce per-interview costs. Currently each feedback generation costs us about $0.12 via Gemini API. With a self-hosted model on a GPU instance, we estimate we could bring it down to $0.02 per interview. The tradeoff is infrastructure complexity and potentially lower quality feedback. Stress test this idea for me.",
+      "expected_output": "Should recognize 'stress test this idea' as a trigger phrase. Should conduct deep Socratic interview about the cost model, quality requirements, team capacity. Should select personas spanning ML engineering, finance, end users, DevOps, competitors, etc. 10th Man should build a thorough counter-case.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I want to expand NestPrep into the B2B market — selling our AI interview prep platform to universities and coding bootcamps as a white-label solution. They'd pay a monthly subscription per student seat. We'd strip our branding and let them customize the look. Challenge this plan.",
+      "expected_output": "Should recognize 'challenge this plan' as a trigger. Should ask deep questions about B2B sales motion, pricing, support capacity, product-market fit. Personas should include university procurement officer, bootcamp director, current B2C user, competitor, student, teaching assistant, etc. Report should have clear synthesis and actionable next steps.",
+      "files": []
+    }
+  ]
+}

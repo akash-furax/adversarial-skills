@@ -1,0 +1,23 @@
+{
+  "skill_name": "red-blue",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "red team my auth service — it handles JWT tokens and OTP login. I want to know if someone could bypass authentication",
+      "expected_output": "Red agent reads auth middleware, JWT handling, OTP flow. Produces findings with specific file:line references showing exploitable vulnerabilities. Blue agent proposes fixes with diffs.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "run a red/blue engagement on the payment processing in our commerce-service. We use Razorpay webhooks and I want to make sure the signature verification is solid",
+      "expected_output": "Red agent targets webhook signature verification, payment order creation, and credit manipulation vectors. Produces PoC attack scenarios. Blue patches with defense-in-depth fixes.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I just deployed a new Terraform config for our GCP infrastructure. Can you attack the infrastructure setup and find misconfigurations?",
+      "expected_output": "Red agent reads Terraform files, identifies overly permissive IAM, public exposure, missing encryption. Provides specific resource references. Blue proposes terraform fixes.",
+      "files": []
+    }
+  ]
+}
