@@ -1,0 +1,15 @@
+{
+  "name": "akash-furax",
+  "description": "Adversarial skills for Claude Code: 10th Man devil's advocacy and Red/Blue security engagement",
+  "owner": {
+    "name": "akash-furax"
+  },
+  "plugins": [
+    {
+      "name": "adversarial-skills",
+      "description": "Adversarial reasoning skills: 10th Man devil's advocacy framework and Red/Blue security engagement simulation",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}
